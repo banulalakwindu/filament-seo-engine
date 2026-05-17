@@ -1,0 +1,20 @@
+parameters:
+    level: max
+    paths:
+        - src
+    bootstrapFiles:
+        - vendor/autoload.php
+    reportUnmatchedIgnoredErrors: false
+    ignoreErrors:
+        -
+            identifier: return.type
+            path: src/Resources/StaticPageSeos/Pages/EditStaticPageSeo.php
+        -
+            identifier: return.unusedType
+            path: src/Resources/StaticPageSeos/Pages/EditStaticPageSeo.php
+        -
+            identifier: cast.string
+            path: src/Resources/StaticPageSeos/StaticPageSeoResource.php
+        -
+            identifier: return.unusedType
+            path: src/Resources/StaticPageSeos/StaticPageSeoResource.php
